@@ -13,7 +13,7 @@ module Omnigollum
       end
 
       def loginurl
-        @auth[:route_prefix] + 'login' + (defined?(@auth_params) ? @auth_params : '')
+        @auth[:route_prefix] + '/login' + (defined?(@auth_params) ? @auth_params : '')
       end
     end
   end

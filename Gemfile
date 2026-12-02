@@ -1,5 +1,5 @@
-source "http://rubygems.org"
+source "https://rubygems.org"
 
-gem 'gollum'
-gem 'omniauth'
-gem 'mustache', ">= 0.99.5"
+gem 'gollum', '>= 5.0'
+gem 'omniauth', '~> 2.0'
+gem 'mustache', '~> 1.1'
